@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>HERO - Success</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+</head>
+
+<body class="bg-light">
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-dark bg-dark">
+
+        <div class="container">
+
+            <a class="navbar-brand" href="/">HERO</a>
+
+            <a href="/" class="btn btn-outline-light btn-sm">
+                Home
+            </a>
+
+        </div>
+
+    </nav>
+
+
+    <!-- Success Message -->
+    <div class="container d-flex justify-content-center align-items-center"
+         style="min-height: 80vh;">
+
+        <div class="card shadow text-center p-4" style="max-width: 500px; width: 100%;">
+
+            <div class="card-body">
+
+                <div class="mb-3">
+                    <span class="text-success display-1">&#10004;</span>
+                </div>
+
+                <h2 class="text-success mb-3">
+                    Project Added Successfully!
+                </h2>
+
+                <p class="text-muted mb-4">
+                    Your project has been saved successfully.
+                </p>
+
+
+                <!-- Navigation Buttons -->
+                <div class="d-grid gap-3">
+
+                    <a href="/addproject" class="btn btn-primary">
+                        Add Another Project
+                    </a>
+
+                    <a href="/read" class="btn btn-success">
+                        View All Projects
+                    </a>
+
+                    <a href="/" class="btn btn-outline-dark">
+                        Go to Home Page
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+</body>
+
+</html>
